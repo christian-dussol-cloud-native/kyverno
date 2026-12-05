@@ -473,6 +473,5 @@ Every guard rail in this Skill exists because I hit the wall it prevents, polici
 
 ---
 
-## License
-
-CC BY-SA 4.0 — See [LICENSE](LICENSE)
+## Licenses
+Apache-2.0: see [LICENSE](LICENSE). The rest of the repository follows the root licenses (Apache-2.0 for code, CC BY-SA 4.0 for content).

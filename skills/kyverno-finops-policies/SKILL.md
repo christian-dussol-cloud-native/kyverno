@@ -13,7 +13,7 @@ description: >
   Requires OpenCost MCP server connected. Do NOT use for general
   Kyverno policy generation (use kyverno-policy-generator) or policy
   auditing (use kyverno-policy-auditor).
-license: CC BY-SA 4.0
+license: Apache-2.0
 metadata:
   author: Christian Dussol
   version: 0.1.0
