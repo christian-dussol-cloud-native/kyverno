@@ -9,7 +9,7 @@ description: >
   compliant", or asks about policy best practices, missing annotations, or
   governance gaps. Do NOT use for creating new policies (use kyverno-policy-generator
   instead).
-license: CC BY-SA 4.0
+license: Apache-2.0
 metadata:
   author: Chris Dussol
   version: 0.1.0
